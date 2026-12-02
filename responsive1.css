@@ -1,0 +1,195 @@
+@media (max-width: 480px) {
+  header {
+    max-width: 100%;
+    position: fixed;
+    top: 0px;
+  }
+
+  header nav {
+    width: 100%;
+    top: 0px;
+    height: auto;
+    padding: 5px 5px;
+    margin: 0px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header nav .selling_section {
+    display: none;
+  }
+  header nav .logo {
+    width: 40%;
+  }
+  header nav .logo img {
+    width: 100%;
+  }
+  header nav .selling_section {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  header nav .icon {
+    width: 50%;
+    justify-content: center;
+    padding-left: 0px;
+  }
+  header nav .icon_bar {
+    width: 10%;
+    display: block;
+    text-align: center;
+  }
+  .mobile-menu {
+    transition: all 2s linear;
+  }
+  #check:checked ~ .mobile-menu {
+    position: absolute;
+    top: 0;
+    left: 0px;
+    min-height: 35vh;
+    display: block;
+    background-color: white;
+    color: black;
+    display: flex;
+    width: 150px;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    z-index: 3;
+  }
+  #check:checked ~ .mobile-menu a {
+    padding: 10px;
+    margin: 0;
+    text-align: left;
+    font-size: 16px;
+    color: black;
+    width: 100%;
+  }
+  header nav .icon_bar i {
+    font-size: 25px;
+  }
+
+  /* --------------hero Section------------ */
+  .hero_section {
+    width: 100%;
+    margin-top: 30px;
+    position: relative;
+    z-index: -1;
+  }
+  .hero_section img {
+    position: relative;
+    top: 10%;
+    height: 65%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  /* ----------------------Our Best Seller------------------------ */
+  .our_best_sellers {
+    width: 100%;
+  }
+  .our_best_sellers h2 {
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    width: 100%;
+    font-size: 1rem;
+  }
+  .slike_bar {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .slike_bar .container {
+    width: 300px;
+  }
+  .slike_bar .container img {
+    width: 100%;
+  }
+
+  /* shop BY category */
+  .shop_by_category {
+    margin-top: 10px;
+    padding: 0 20px;
+  }
+  .shop_by_category h2 {
+    font-size: 1rem;
+    margin: 0 0 250px;
+  }
+  .shop_by_category_image {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+  }
+  .shop_by_category_image .images {
+    display: flex;
+    width: 70%;
+    flex-direction: column;
+  }
+
+  /* ---------------- New Launches (mobile) ---------------- */
+  .new_launches_card {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+  }
+  .new_launches .new_launches_card .new_launches_container {
+    width: 90%;
+    max-width: 320px;
+    height: auto;
+    margin-bottom: 25px;
+  }
+  .new_launches .new_launches_card .new_launches_container .image_class img {
+    height: 220px;
+  }
+  .new_launches .new_launches_card .new_launches_container .content {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ---------------- Last Two Images (mobile) ---------------- */
+  .last_two_images {
+    margin-left: 0;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+  }
+  .last_two_images .one {
+    width: 90%;
+    height: auto;
+    margin-bottom: 25px;
+  }
+  .last_two_images .one img {
+    height: 220px;
+  }
+  .last_two_images .one .content {
+    height: auto;
+    padding: 15px 0;
+  }
+  .last_two_images .one .content .show_me span {
+    font-size: 24px;
+  }
+
+  /* ---------------- Footer (mobile) ---------------- */
+  .footer {
+    height: auto;
+    padding: 40px 20px;
+    flex-direction: column;
+  }
+  .footer .company_overview,
+  .footer .quicklinks,
+  .footer .contact_us {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+  }
+}
+
+/* Safety net - outside the media query so it always applies */
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
